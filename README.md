@@ -28,6 +28,10 @@ This repository contains my Frontend AI Engineering Capstone project. The purpos
 - [ ] Learn React
 - [ ] Deploy the application
 
+## AI Workflow
+
+Always review AI suggestions before applying them.
+
 ## Author
 
 Harsh Kumar
