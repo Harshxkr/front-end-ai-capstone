@@ -32,6 +32,11 @@ This repository contains my Frontend AI Engineering Capstone project. The purpos
 
 Always review AI suggestions before applying them.
 
+## Current Status
+
+Project setup completed successfully. Next up: building the frontend.
+
+
 ## Author
 
 Harsh Kumar
