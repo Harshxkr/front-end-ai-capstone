@@ -1,4 +1,4 @@
-# CLAUDE.md
+# CURSOR.md
 
 ## Project
 
